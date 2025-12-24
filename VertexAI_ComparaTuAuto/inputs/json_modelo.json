@@ -1,0 +1,2932 @@
+{
+  "modelos": [
+    {
+      "modelo_version": "Amarok (Comfortline 580TDI 4Motion Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                1.0,
+                3.0,
+                1.0,
+                4.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                2.0,
+                2.0,
+                1.0,
+                5.0,
+                null,
+                1.0,
+                1.0,
+                1.0,
+                3.0,
+                null,
+                5.0,
+                5.0,
+                5.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                1.0,
+                3.0,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                null,
+                null,
+                3.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                4.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                null,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                3.0,
+                5.0,
+                1.0,
+                3.0,
+                null,
+                2.0,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                null,
+                null,
+                null,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                null,
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Amarok (Extreme 580TDI 4Motion Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                1.0,
+                3.0,
+                1.0,
+                4.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                4.0,
+                4.0,
+                1.0,
+                5.0,
+                5.0,
+                1.0,
+                1.0,
+                3.0,
+                3.0,
+                null,
+                5.0,
+                5.0,
+                5.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                1.0,
+                3.0,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                null,
+                null,
+                3.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                4.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                null,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                3.0,
+                5.0,
+                1.0,
+                3.0,
+                null,
+                2.0,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                null,
+                null,
+                null,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                null,
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Amarok (Highline 580TDI 4Motion Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                null,
+                null,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                1.0,
+                3.0,
+                1.0,
+                4.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                4.0,
+                4.0,
+                1.0,
+                5.0,
+                5.0,
+                1.0,
+                1.0,
+                3.0,
+                3.0,
+                null,
+                5.0,
+                5.0,
+                5.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                1.0,
+                3.0,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                null,
+                null,
+                3.0,
+                4.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                4.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                null,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                3.0,
+                5.0,
+                1.0,
+                3.0,
+                null,
+                2.0,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                null,
+                null,
+                null,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                null,
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Nivus (Comfortline 170TSI MEC)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                2.0,
+                2.0,
+                1.0,
+                1.0,
+                null,
+                1.0,
+                1.0,
+                1.0,
+                3.0,
+                null,
+                null,
+                1.0,
+                5.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                1.0,
+                3.0,
+                2.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                3.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                null,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                5.0,
+                2.0,
+                3.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                null,
+                5.0,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Nivus (Comfortline 200TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                2.0,
+                2.0,
+                1.0,
+                1.0,
+                null,
+                1.0,
+                1.0,
+                1.0,
+                3.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                1.0,
+                3.0,
+                2.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                3.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                5.0,
+                2.0,
+                3.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                null,
+                5.0,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Nivus (Highline 200TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                3.0,
+                2.0,
+                1.0,
+                1.0,
+                null,
+                1.0,
+                1.0,
+                3.0,
+                3.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                1.0,
+                3.0,
+                2.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                3.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                5.0,
+                2.0,
+                3.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                null,
+                5.0,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "T-Cross (Comfortline 170TSI Mec)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                2.0,
+                2.0,
+                1.0,
+                1.0,
+                null,
+                1.0,
+                1.0,
+                1.0,
+                3.0,
+                null,
+                null,
+                1.0,
+                5.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                null,
+                3.0,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                3.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                null,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                null,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                null,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                null,
+                5.0,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "T-Cross (Comfortline 200TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                2.0,
+                2.0,
+                1.0,
+                1.0,
+                null,
+                1.0,
+                1.0,
+                3.0,
+                3.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                null,
+                3.0,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                3.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                null,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                null,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                null,
+                5.0,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "T-Cross (Highline 200TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                3.0,
+                2.0,
+                1.0,
+                1.0,
+                null,
+                1.0,
+                1.0,
+                3.0,
+                3.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                null,
+                3.0,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                3.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                null,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                null,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                null,
+                5.0,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "T-Cross (Trendline 200TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                2.0,
+                2.0,
+                1.0,
+                1.0,
+                null,
+                1.0,
+                1.0,
+                1.0,
+                3.0,
+                null,
+                null,
+                5.0,
+                5.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                1.0,
+                null,
+                3.0,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                3.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                null,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                null,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                null,
+                5.0,
+                1.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Taos (Comfortline 250TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                4.0,
+                2.0,
+                1.0,
+                3.0,
+                null,
+                1.0,
+                1.0,
+                1.0,
+                3.0,
+                null,
+                null,
+                null,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                null,
+                null,
+                3.0,
+                2.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                4.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                3.0,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                3.0,
+                3.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                1.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                null,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Taos (Highline 250TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                4.0,
+                2.0,
+                1.0,
+                3.0,
+                null,
+                1.0,
+                1.0,
+                5.0,
+                3.0,
+                null,
+                null,
+                null,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                null,
+                null,
+                3.0,
+                2.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                4.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                3.0,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                3.0,
+                3.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                1.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Taos (Trendline 250TSI Tip)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                4.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                2.0,
+                2.0,
+                1.0,
+                null,
+                null,
+                1.0,
+                1.0,
+                1.0,
+                3.0,
+                null,
+                null,
+                null,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                null,
+                null,
+                3.0,
+                2.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                null,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                4.0,
+                null,
+                3.0,
+                2.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                3.0,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                2.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                4.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                3.0,
+                3.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                1.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                null,
+                null
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Tiguan (Life 250TSI 2WD DSG)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                5.0,
+                2.0,
+                1.0,
+                3.0,
+                5.0,
+                5.0,
+                null,
+                null,
+                null,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                5.0,
+                null,
+                3.0,
+                4.0,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                null,
+                null,
+                3.0,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                3.0,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                4.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                5.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                3.0,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                1.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Tiguan (Life Plus 250TSI 2WD DSG)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                5.0,
+                4.0,
+                5.0,
+                3.0,
+                5.0,
+                5.0,
+                null,
+                null,
+                null,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                5.0,
+                null,
+                3.0,
+                4.0,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                null,
+                null,
+                3.0,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                3.0,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                4.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                5.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                3.0,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                1.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modelo_version": "Tiguan (R-Line 250TSI 2WD DSG)",
+      "categorias": [
+        {
+          "nombre": "Seguridad",
+          "subcategorias": [
+            {
+              "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Activa: Frenos y Estabilidad",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Seguridad Pasiva: Estructura y Airbags",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Economía de uso",
+          "subcategorias": [
+            {
+              "nombre": "Consumo estimado de combustible",
+              "items": [
+                null,
+                3.0,
+                5.0,
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "nombre": "Costo de mantenimiento anual",
+              "items": [
+                null
+              ]
+            },
+            {
+              "nombre": "Valor de reventa",
+              "items": [
+                null
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Espacio y Confort",
+          "subcategorias": [
+            {
+              "nombre": "Comodidad del viaje",
+              "items": [
+                5.0,
+                4.0,
+                5.0,
+                3.0,
+                5.0,
+                5.0,
+                null,
+                null,
+                null,
+                5.0,
+                5.0,
+                5.0,
+                5.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Detalles y practicidad",
+              "items": [
+                5.0,
+                null,
+                3.0,
+                4.0,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null,
+                null,
+                5.0,
+                null,
+                5.0,
+                5.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Espacio útil",
+              "items": [
+                null,
+                null,
+                3.0,
+                3.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Manejo y Potencia",
+          "subcategorias": [
+            {
+              "nombre": "Rendimiento del motor",
+              "items": [
+                3.0,
+                3.0
+              ]
+            },
+            {
+              "nombre": "Control y estabilidad",
+              "items": [
+                3.0,
+                4.0,
+                2.0
+              ]
+            },
+            {
+              "nombre": "Transmisión",
+              "items": [
+                5.0
+              ]
+            }
+          ]
+        },
+        {
+          "nombre": "Tecnología y conectividad",
+          "subcategorias": [
+            {
+              "nombre": "Multimedia y dispositivos",
+              "items": [
+                5.0,
+                5.0,
+                null,
+                1.0,
+                3.0,
+                null,
+                3.0,
+                3.0,
+                null
+              ]
+            },
+            {
+              "nombre": "Asistentes de manejo",
+              "items": [
+                5.0,
+                5.0,
+                5.0,
+                1.0,
+                5.0
+              ]
+            },
+            {
+              "nombre": "Comodidad digital",
+              "items": [
+                5.0,
+                5.0,
+                5.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

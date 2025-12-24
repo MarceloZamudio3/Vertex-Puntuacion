@@ -1,0 +1,1003 @@
+[
+  {
+    "categoria": "Seguridad",
+    "subcategorias": [
+      {
+        "nombre": "Asistencias Avanzadas a la Conducción (ADAS)",
+        "descripcion": "Elementos que protegen a los ocupantes en caso de un choque.",
+        "peso": 30,
+        "campos": [
+          {
+            "nombre": "Alerta de Colisión Frontal (FCW)",
+            "tipo": "booleano",
+            "descripcion": "Advierte al conductor de una posible colisión frontal.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Alerta de Tráfico Cruzado Trasero (RCTA)",
+            "tipo": "booleano",
+            "descripcion": "Advierte sobre vehículos que cruzan detrás al salir en reversa.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Asistente y Alerta de Salida de Carril (LKA/LDW)",
+            "tipo": "booleano",
+            "descripcion": "Detecta desvíos involuntarios de carril y asiste para mantener el vehículo dentro de su carril.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Control de Crucero Adaptativo (ACC)",
+            "tipo": "booleano",
+            "descripcion": "Mantiene automáticamente la velocidad y distancia con respecto al vehículo de adelante.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Frenado Autónomo de Emergencia (AEB)",
+            "tipo": "booleano",
+            "descripcion": "El vehículo frena automáticamente para evitar o reducir el impacto de una colisión.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Monitor de Punto Ciego (BSM/BSD)",
+            "tipo": "booleano",
+            "descripcion": "Advierte al conductor sobre vehículos en el punto ciego.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Seguridad Activa: Frenos y Estabilidad",
+        "descripcion": "Sistemas que mejoran el control y la estabilidad del vehículo durante la conducción.",
+        "peso": 45,
+        "campos": [
+          {
+            "nombre": "Asistente de arranque en pendiente (HAC/HSA)",
+            "tipo": "booleano",
+            "descripcion": "Ayuda a evitar que el vehículo retroceda en pendientes al iniciar la marcha.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Control Electrónico de Estabilidad (ESC/ESP)",
+            "tipo": "booleano",
+            "descripcion": "El ESC evita derrapes y pérdida de control en maniobras bruscas.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Control de Tracción (TCS)",
+            "tipo": "booleano",
+            "descripcion": "El TCS evita el deslizamiento de las ruedas en aceleraciones.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Sistema de frenos",
+            "tipo": "categórico",
+            "descripcion": "Los sistemas avanzados de frenado reducen las distancias de detención y mejoran la estabilidad.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Frenos convencionales",
+              "2": "ABS",
+              "3": "ABS + EBD",
+              "4": "ABS + EBD + BA",
+              "5": "Sistema avanzado con regeneración / control electrónico completo"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Seguridad Pasiva: Estructura y Airbags",
+        "descripcion": "Tecnologías que asisten al conductor y ayudan a prevenir accidentes.",
+        "peso": 25,
+        "campos": [
+          {
+            "nombre": "Anclajes para sillas de niños",
+            "tipo": "booleano",
+            "descripcion": "Los anclajes ISOFIX o LATCH garantizan la correcta instalación de sistemas de retención infantil.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Cinturones de seguridad",
+            "tipo": "categórico",
+            "descripcion": "Los cinturones con tecnologías avanzadas (pretensores, limitador de fuerza, ajuste en altura) mejoran la seguridad pasiva.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Cinturón de 2 puntos sin ajuste",
+              "2": "Cinturón de 3 puntos básico",
+              "3": "3 puntos con ajuste en altura",
+              "4": "3 puntos con pretensor",
+              "5": "3 puntos con pretensor y limitador de fuerza"
+            }
+          },
+          {
+            "nombre": "Número y tipo de airbags",
+            "tipo": "numérico",
+            "descripcion": "Más airbags en diferentes posiciones ofrecen mayor protección a los ocupantes en caso de colisión.",
+            "unidad": "cantidad",
+            "puntaje": {
+              "1": "2 airbags (frontales)",
+              "3": "4 airbags (frontales y laterales)",
+              "5": ">=6 airbags (frontales, laterales, cortina)"
+            }
+          },
+          {
+            "nombre": "Tipo de carrocería",
+            "tipo": "categórico",
+            "descripcion": "Una carrocería reforzada o con deformación programada reduce el riesgo de lesiones en una colisión.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Convencional",
+              "3": "Reforzada parcial",
+              "5": "Deformación programada / reforzada avanzada"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoria": "Economía de uso",
+    "subcategorias": [
+      {
+        "nombre": "Consumo estimado de combustible",
+        "descripcion": "Información sobre cuánto combustible usa el vehículo y qué tan eficiente es.",
+        "peso": 50,
+        "campos": [
+          {
+            "nombre": "Cilindrada",
+            "tipo": "numérico",
+            "descripcion": "Un motor con menor cilindrada suele tener mejor eficiencia de combustible.",
+            "unidad": "litros",
+            "puntaje": {
+              "1": ">3.0",
+              "2": "2.1-3.0",
+              "3": "1.7-2.0",
+              "4": "1.3-1.6",
+              "5": "<=1.2"
+            }
+          },
+          {
+            "nombre": "Tipo de carrocería",
+            "tipo": "categórico",
+            "descripcion": "La aerodinámica y peso de la carrocería influyen en el consumo de combustible.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Pick Up",
+              "2": "Multipropósito",
+              "3": "Camioneta / SUV",
+              "4": "Deportivo",
+              "5": "Sedán / Hatchback"
+            }
+          },
+          {
+            "nombre": "Tipo de tracción",
+            "tipo": "categórico",
+            "descripcion": "La tracción influye en el consumo: más ejes motrices implican mayor gasto.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "4x4 4WD",
+              "3": "AWD",
+              "5": "4x2 RWD / 4x2 FWD"
+            }
+          },
+          {
+            "nombre": "Motorización híbrida",
+            "tipo": "booleano",
+            "descripcion": "Los vehículos híbridos consumen menos combustible que los motores convencionales.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Transmisión",
+            "tipo": "categórico",
+            "descripcion": "El tipo de transmisión influye en la eficiencia con la que el motor entrega la potencia a las ruedas, afectando directamente el consumo de combustible.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Transmisión de Doble Embrague (DSG/DGT) / Transmisión Manual Secuencial",
+              "2": "Transmisión Manual",
+              "3": "Transmisión Automática (convencional)",
+              "4": "Transmisión Manual Automatizada (AMT)",
+              "5": "Transmisión Electrónica Variable (EVT) / Transmisión CVT (Continuamente Variable)"
+            }
+          },
+          {
+            "nombre": "Tipo de Combustible",
+            "tipo": "categórico",
+            "descripcion": "El tipo de combustible influye en el costo de uso y eficiencia energética.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Gasolina convencional",
+              "2": "Diésel",
+              "3": "Mild-hybrid",
+              "4": "Híbrido enchufable (PHEV)",
+              "5": "100% eléctrico"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Costo de mantenimiento anual",
+        "descripcion": "Estimación del gasto anual en servicios preventivos.",
+        "peso": 30,
+        "campos": [
+          {
+            "nombre": "Costo anualizado de mantenimiento preventivo",
+            "tipo": "numérico",
+            "descripcion": "Un menor costo de mantenimiento reduce el gasto total de propiedad.",
+            "unidad": null,
+            "puntaje": {
+              "1": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Valor de reventa",
+        "descripcion": "Indica cuánto se deprecia el vehículo con el tiempo.",
+        "peso": 20,
+        "campos": [
+          {
+            "nombre": "Depreciación en 3 años",
+            "tipo": "numérico",
+            "descripcion": "Una menor depreciación mantiene el valor de reventa del vehículo.",
+            "unidad": null,
+            "puntaje": {
+              "1": null,
+              "2": null,
+              "3": null,
+              "4": null,
+              "5": null
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoria": "Espacio y Confort",
+    "subcategorias": [
+      {
+        "nombre": "Espacio útil",
+        "descripcion": "Medidas y capacidades que determinan el espacio interior disponible para pasajeros y carga.",
+        "peso": 40,
+        "campos": [
+          {
+            "nombre": "Capacidad de maletera (asiento posicion normal)",
+            "tipo": "numérico",
+            "descripcion": "Indica el volumen de carga disponible con todas las filas de asientos en uso.",
+            "unidad": "litros",
+            "puntaje": {
+              "1": "<150",
+              "2": "150-299",
+              "3": "300-449",
+              "4": "450-599",
+              "5": ">=600"
+            }
+          },
+          {
+            "nombre": "Capacidad de maletera (filas abatidas)",
+            "tipo": "numérico",
+            "descripcion": "Volumen máximo de carga disponible con filas posteriores abatidas.",
+            "unidad": "litros",
+            "puntaje": {
+              "1": "<800",
+              "2": "800-1099",
+              "3": "1100-1499",
+              "4": "1500-1799",
+              "5": ">=1800"
+            }
+          },
+          {
+            "nombre": "Número de plazas",
+            "tipo": "numérico",
+            "descripcion": "Cantidad de asientos homologados para ocupantes.",
+            "unidad": "plazas",
+            "puntaje": {
+              "1": "2-3",
+              "2": "4",
+              "3": "5",
+              "4": "6",
+              "5": ">=7"
+            }
+          },
+          {
+            "nombre": "Distancia entre ejes",
+            "tipo": "numérico",
+            "descripcion": "La distancia entre ejes influye directamente en la habitabilidad del espacio interior.",
+            "unidad": "mm",
+            "puntaje": {
+              "1": "<2500",
+              "2": "2500-2699",
+              "3": "2700-2899",
+              "4": "2900-3099",
+              "5": ">=3100"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Comodidad del viaje",
+        "descripcion": "Equipamiento que mejora la experiencia de los ocupantes: asientos, clima, volante y elementos de confort.",
+        "peso": 35,
+        "campos": [
+          {
+            "nombre": "Sistema de climatización",
+            "tipo": "categórico",
+            "descripcion": "Influye en el confort térmico de los ocupantes.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Sin aire acondicionado",
+              "2": "Aire acondicionado manual",
+              "3": "Climatizador automático 1 zona",
+              "4": "Climatizador automático 2 zonas",
+              "5": "Climatizador automático >=3 zonas"
+            }
+          },
+          {
+            "nombre": "Asientos delanteros - Ajuste",
+            "tipo": "categórico",
+            "descripcion": "El ajuste de asientos determina la ergonomía y personalización de la postura.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Fijo o sin ajuste",
+              "2": "Ajuste manual básico (longitudinal y respaldo)",
+              "3": "Ajuste manual múltiple (longitudinal, respaldo y altura)",
+              "4": "Ajuste eléctrico basico (longitudinal y respaldo)",
+              "5": "Ajuste eléctrico múltiple (longitudinal, respaldo y altura)"
+            }
+          },
+          {
+            "nombre": "Asientos delanteros - Función de memoria",
+            "tipo": "booleano",
+            "descripcion": "Permite recuperar configuraciones preestablecidas de asiento.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Asientos delanteros - Soporte lumbar",
+            "tipo": "categórico",
+            "descripcion": "El soporte lumbar mejora la ergonomía en trayectos largos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Sin soporte",
+              "3": "Manual",
+              "5": "Eléctrico"
+            }
+          },
+          {
+            "nombre": "Asientos delanteros - Calefacción",
+            "tipo": "booleano",
+            "descripcion": "Mejora el confort en climas fríos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Asientos delanteros - Ventilación",
+            "tipo": "booleano",
+            "descripcion": "Aumenta el confort en climas cálidos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Asientos delanteros - Función de masaje",
+            "tipo": "booleano",
+            "descripcion": "Ofrece mayor confort en viajes largos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Tapizado de asientos",
+            "tipo": "categórico",
+            "descripcion": "El material del tapizado influye en la percepción de calidad y confort.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Tela",
+              "3": "Cuero sintético / mixto",
+              "5": "Cuero natural"
+            }
+          },
+          {
+            "nombre": "Ajuste de volante",
+            "tipo": "categórico",
+            "descripcion": "Un volante ajustable mejora la postura de conducción.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Fijo",
+              "3": "Solo altura",
+              "5": "Altura y profundidad"
+            }
+          },
+          {
+            "nombre": "Volante calefactable",
+            "tipo": "booleano",
+            "descripcion": "Proporciona confort adicional en climas fríos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Volante multifunción",
+            "tipo": "booleano",
+            "descripcion": "Permite controlar funciones sin quitar las manos del volante.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Volante con paddle shift",
+            "tipo": "booleano",
+            "descripcion": "Agrega deportividad y control en la conducción.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Apoyabrazos central delantero",
+            "tipo": "booleano",
+            "descripcion": "Incrementa la comodidad del conductor y copiloto.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Apoyabrazos central trasero",
+            "tipo": "booleano",
+            "descripcion": "Mejora el confort de los pasajeros traseros.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Detalles y practicidad",
+        "descripcion": "Características que facilitan el uso diario: configuraciones, iluminación, almacenamiento y funciones de espejos o portón.",
+        "peso": 25,
+        "campos": [
+          {
+            "nombre": "Portón trasero",
+            "tipo": "categórico",
+            "descripcion": "Facilita el acceso al maletero.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Manual",
+              "3": "Eléctrico",
+              "5": "Electrico + Con gestos o pie"
+            }
+          },
+          {
+            "nombre": "Techo",
+            "tipo": "categórico",
+            "descripcion": "Influye en la percepción de amplitud y luminosidad del habitáculo.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Convencional",
+              "2": "Sunroof (medio techo)",
+              "3": "Panorámico fijo",
+              "5": "Panorámico corredizo"
+            }
+          },
+          {
+            "nombre": "Suspensión delantera",
+            "tipo": "categórico",
+            "descripcion": "Afecta el confort y manejo.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Suspensión Rígida",
+              "2": "Suspensión Semirígida",
+              "3": "Suspensión MacPherson / Suspensión Independiente",
+              "4": "Suspensión de Doble Brazo Oscilante",
+              "5": "Suspensión Neumática / Suspensión Electrónica"
+            }
+          },
+          {
+            "nombre": "Suspensión trasera",
+            "tipo": "categórico",
+            "descripcion": "Influye en la comodidad y estabilidad en marcha.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Suspensión Rígida",
+              "2": "Suspensión Semirígida",
+              "3": "Suspensión MacPherson / Suspensión Independiente",
+              "4": "Suspensión de Doble Brazo Oscilante",
+              "5": "Suspensión Neumática / Suspensión Electrónica"
+            }
+          },
+          {
+            "nombre": "Espejos exteriores - Regulación eléctrica",
+            "tipo": "booleano",
+            "descripcion": "Facilita la personalización y seguridad del conductor.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Espejos exteriores - Función de memoria",
+            "tipo": "booleano",
+            "descripcion": "Permite recuperar ajustes predefinidos junto con el asiento.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Espejos exteriores - Desempañador",
+            "tipo": "booleano",
+            "descripcion": "Mejora la visibilidad en condiciones de humedad o frío.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Espejo interior antideslumbramiento automático",
+            "tipo": "booleano",
+            "descripcion": "Aumenta la seguridad al reducir deslumbramientos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Configuración de asientos traseros",
+            "tipo": "categórico",
+            "descripcion": "Flexibilidad del espacio interior para pasajeros y carga.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Fijos",
+              "3": "Abatibles 60/40",
+              "4": "Abatibles 40/20/40",
+              "5": "Modularidad avanzada"
+            }
+          },
+          {
+            "nombre": "Número de portavasos",
+            "tipo": "numérico",
+            "descripcion": "Contribuye a la practicidad del uso diario.",
+            "unidad": "cantidad",
+            "puntaje": {
+              "1": "0-1",
+              "2": "2-3",
+              "3": "4-5",
+              "4": "6-7",
+              "5": ">=8"
+            }
+          },
+          {
+            "nombre": "Portaobjetos en puertas",
+            "tipo": "booleano",
+            "descripcion": "Mejora la practicidad en viajes y trayectos urbanos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Cortinillas parasol en 2da fila",
+            "tipo": "booleano",
+            "descripcion": "Incrementa el confort de pasajeros en trayectos largos y soleados.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Iluminación interior ambiental LED",
+            "tipo": "booleano",
+            "descripcion": "Mejora la sensación premium y el confort en cabina.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Iluminación de lectura LED",
+            "tipo": "booleano",
+            "descripcion": "Aporta comodidad para pasajeros en viajes nocturnos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Iluminación en reposapiés",
+            "tipo": "booleano",
+            "descripcion": "Agrega un detalle de confort y estética en cabina.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoria": "Manejo y Potencia",
+    "subcategorias": [
+      {
+        "nombre": "Rendimiento del motor",
+        "descripcion": "Potencia y torque que definen la fuerza y respuesta del vehículo.",
+        "peso": 55,
+        "campos": [
+          {
+            "nombre": "Potencia máxima",
+            "tipo": "numérico",
+            "descripcion": "La potencia mide la capacidad del motor para generar velocidad y rendimiento.",
+            "unidad": "HP",
+            "puntaje": {
+              "1": "<100",
+              "2": "100-149",
+              "3": "150-199",
+              "4": "200-299",
+              "5": ">=300"
+            }
+          },
+          {
+            "nombre": "Torque máximo",
+            "tipo": "numérico",
+            "descripcion": "El torque representa la fuerza de empuje del motor, clave para aceleraciones y carga.",
+            "unidad": "Nm",
+            "puntaje": {
+              "1": "<150",
+              "2": "150-249",
+              "3": "250-349",
+              "4": "350-499",
+              "5": ">=500"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Transmisión",
+        "descripcion": "Sistema que realiza los cambios de marcha y define la suavidad de conducción.",
+        "peso": 20,
+        "campos": [
+          {
+            "nombre": "Transmisión",
+            "tipo": "categórico",
+            "descripcion": "El tipo de transmisión afecta la suavidad, rapidez de cambios y control del vehículo.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Transmisión Electrónica Variable (EVT) / Transmisión CVT (Continuamente Variable)",
+              "2": "Transmisión Manual Automatizada (AMT)",
+              "3": "Transmisión Automática (convencional)",
+              "4": "Transmisión Manual",
+              "5": "Transmisión de Doble Embrague (DSG/DGT) / Transmisión Manual Secuencial"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Control y estabilidad",
+        "descripcion": "Suspensión y tracción que influyen en el agarre y manejo.",
+        "peso": 25,
+        "campos": [
+          {
+            "nombre": "Suspensión delantera",
+            "tipo": "categórico",
+            "descripcion": "El tipo de suspensión influye en la comodidad y estabilidad al conducir en distintos terrenos.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Suspensión Rígida",
+              "2": "Suspensión Semirígida",
+              "3": "Suspensión MacPherson / Suspensión Independiente",
+              "4": "Suspensión de Doble Brazo Oscilante",
+              "5": "Suspensión Neumática / Suspensión Electrónica"
+            }
+          },
+          {
+            "nombre": "Suspensión trasera",
+            "tipo": "categórico",
+            "descripcion": "Complementa a la suspensión delantera, siendo clave para la estabilidad, el confort de los pasajeros y el comportamiento del vehículo con carga.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Suspensión Rígida",
+              "2": "Suspensión Semirígida",
+              "3": "Suspensión MacPherson / Suspensión Independiente",
+              "4": "Suspensión de Doble Brazo Oscilante",
+              "5": "Suspensión Neumática / Suspensión Electrónica"
+            }
+          },
+          {
+            "nombre": "Tracción",
+            "tipo": "categórico",
+            "descripcion": "La tracción determina la capacidad de agarre en distintas condiciones de manejo.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "4x2 RWD",
+              "2": "4x2 FWD",
+              "3": "AWD",
+              "5": "4x4 4WD"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "categoria": "Tecnología y conectividad",
+    "subcategorias": [
+      {
+        "nombre": "Multimedia y dispositivos",
+        "descripcion": "Pantalla, conectividad, audio, puertos y carga para dispositivos.",
+        "peso": 50,
+        "campos": [
+          {
+            "nombre": "Pantalla central",
+            "tipo": "booleano",
+            "descripcion": "Determina si el vehículo cuenta con una pantalla central para infoentretenimiento.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Dimensiones de pantalla central",
+            "tipo": "numérico",
+            "descripcion": "El tamaño de la pantalla influye en la experiencia de uso y visibilidad.",
+            "unidad": "pulgadas",
+            "puntaje": {
+              "1": "<5",
+              "2": "5-6.9",
+              "3": "7-9.9",
+              "4": "10-11.9",
+              "5": ">=12"
+            }
+          },
+          {
+            "nombre": "Compatibilidad básica",
+            "tipo": "booleano",
+            "descripcion": "La integración con Apple CarPlay y Android Auto es un estándar en la conectividad moderna.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Marca de sistema de audio",
+            "tipo": "categórico",
+            "descripcion": "Las marcas premium garantizan mejor fidelidad de sonido.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Genérico",
+              "3": "Intermedio (ej. Pioneer, JVC)",
+              "5": "Premium (ej. Bose, Harman Kardon, Bang & Olufsen)"
+            }
+          },
+          {
+            "nombre": "Número de parlantes",
+            "tipo": "numérico",
+            "descripcion": "Más parlantes permiten mejor distribución del sonido en cabina.",
+            "unidad": "cantidad",
+            "puntaje": {
+              "1": "<4",
+              "2": "4-5",
+              "3": "6-7",
+              "4": "8-10",
+              "5": ">=11"
+            }
+          },
+          {
+            "nombre": "Carga inalámbrica",
+            "tipo": "booleano",
+            "descripcion": "Permite cargar el celular sin necesidad de cables, aportando comodidad.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Número de puertos USB",
+            "tipo": "numérico",
+            "descripcion": "Más puertos USB ofrecen mayor comodidad para los pasajeros.",
+            "unidad": "cantidad",
+            "puntaje": {
+              "1": "1",
+              "2": "2",
+              "3": "3-4",
+              "4": "5-6",
+              "5": ">=7"
+            }
+          },
+          {
+            "nombre": "Tipos de puertos USB",
+            "tipo": "categórico",
+            "descripcion": "La presencia de USB tipo C asegura mayor velocidad de carga y compatibilidad.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Solo Tipo A",
+              "3": "Mixto (Tipo A y C)",
+              "5": "Solo Tipo C"
+            }
+          },
+          {
+            "nombre": "Ubicación de puertos",
+            "tipo": "categórico",
+            "descripcion": "Una buena distribución de puertos incrementa la practicidad.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "Solo delanteros",
+              "3": "Delanteros + segunda fila",
+              "5": "Delanteros + segunda fila + tercera fila"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Asistentes de manejo",
+        "descripcion": "Funciones que apoyan la conducción mediante alertas, control y mejor visión del entorno.",
+        "peso": 25,
+        "campos": [
+          {
+            "nombre": "Control crucero adaptativo",
+            "tipo": "booleano",
+            "descripcion": "Mantiene la velocidad y distancia con el vehículo delantero.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Asistente de mantenimiento de carril",
+            "tipo": "booleano",
+            "descripcion": "Ayuda a mantener el vehículo en el carril correcto.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Frenado automático de emergencia",
+            "tipo": "booleano",
+            "descripcion": "Previene colisiones aplicando frenos de manera autónoma.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Cámara 360°",
+            "tipo": "booleano",
+            "descripcion": "Ofrece una vista panorámica para facilitar el estacionamiento y la seguridad.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Monitoreo de punto ciego",
+            "tipo": "booleano",
+            "descripcion": "Alerta al conductor de vehículos en el punto ciego.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          }
+        ]
+      },
+      {
+        "nombre": "Comodidad digital",
+        "descripcion": "Tecnologías que simplifican el uso diario, como encendido sin llave y comandos por voz.",
+        "peso": 25,
+        "campos": [
+          {
+            "nombre": "Comando por voz",
+            "tipo": "booleano",
+            "descripcion": "Permite interactuar con el vehículo de forma más segura y práctica.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Botón de encendido",
+            "tipo": "booleano",
+            "descripcion": "Aporta comodidad al encender el motor sin llave tradicional.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          },
+          {
+            "nombre": "Llave inteligente",
+            "tipo": "booleano",
+            "descripcion": "Permite abrir y cerrar el vehículo sin sacar la llave del bolsillo.",
+            "unidad": "N/A",
+            "puntaje": {
+              "1": "No",
+              "5": "Sí"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
